@@ -686,7 +686,8 @@ html *::after {
 
 @media screen and (max-width: 50em) {
   .menu {
-    font-size: 0.8em;
+    /* menu is 32.05em wide, so cap it at ~90% of the screen on phones */
+    font-size: min(0.8em, 2.8vw);
   }
 }
 
@@ -861,8 +862,7 @@ html *::after {
 }
 
 #deadline {
-  width: 581px;
-  max-width: 100%;
+  width: min(581px, 90vw);
   position: relative;
   z-index: 1;
 }
