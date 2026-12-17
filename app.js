@@ -1,7 +1,6 @@
 // import { neonCursor } from 'https://unpkg.com/threejs-toys@0.0.8/build/threejs-toys.module.cdn.min.js'
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
-    console.log(entry);
     if (entry.isIntersecting) {
       entry.target.classList.add("show");
     } else {
@@ -14,7 +13,6 @@ const hiddenElement = document.querySelectorAll(".hidden");
 const hiddenElement1 = document.querySelectorAll(".hidden1");
 hiddenElement.forEach((el) => observer.observe(el));
 hiddenElement1.forEach((el) => observer.observe(el));
-("use strict");
 
 const body = document.body;
 const bgColorsBody = ["#ffb457", "#ff96bd", "#9999fb", "#ffe797", "#cffff1"];
@@ -91,14 +89,7 @@ function topFunction() {
 //   sleepTimeCoefX: 0.0025,
 //   sleepTimeCoefY: 0.0025,
 // });
-isPrerenderedUA = userAgent.matches(botUserAgents)
-isMobileUA = userAgent.matches(['mobile', 'android'])
 
-
-if (!isPrerenderedUA) {
-} else {
-  servePreRendered(isMobileUA)
-}
 // Init
 var $ = jQuery;
 var animationTime = 20,

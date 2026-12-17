@@ -1,4 +1,4 @@
-@import url("http://fonts.googleapis.com/css?family=Poppins:wght@200;400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600;700&family=Oswald:wght@400;600&display=swap");
 
 body {
   background-color: #000;
@@ -102,6 +102,12 @@ section {
 
 .logos {
   display: flex;
+}
+
+.logo img {
+  display: block;
+  width: 150px;
+  height: 150px;
 }
 
 .logo:nth-child(2) {
@@ -392,7 +398,6 @@ section {
   position: relative;
   width: var(--sizeX);
   height: var(--sizeY);
-  margin-left: var(sizeX / 2);
   border: calc(var(--sizeX) / 10) solid var(--color);
   border-radius: 50px;
   box-sizing: border-box;
@@ -741,8 +746,8 @@ html *::after {
 
   transform-origin: 4px 0px;
 
-  transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
-  background: 0.5s cubic-bezier(0.77, 0.2, 0.05, 1), opacity 0.55s ease;
+  transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+    background 0.5s cubic-bezier(0.77, 0.2, 0.05, 1), opacity 0.55s ease;
 }
 
 #menuToggle span:first-child {
@@ -858,17 +863,15 @@ html *::after {
 #deadline {
   width: 581px;
   max-width: 100%;
-  height: 158px;
-  position: absolute;
-  /* top: 50%; */
-  left: 50%;
+  position: relative;
   z-index: 1;
-  -webkit-transform: translate(-50%, -50%);
-  transform: translate(-50%, -50%);
 }
 
 #deadline svg {
+  display: block;
   width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
 #progress-time-fill {
@@ -907,15 +910,18 @@ html *::after {
 .deadline-days {
   color: #fff;
   text-align: center;
-  width: 100px;
-  margin: 0 auto;
+  width: 150px;
+  margin: 10px auto 0;
   position: relative;
-  height: 20px;
+  height: 24px;
+  line-height: 24px;
+  white-space: nowrap;
   font-family: "Oswald", sans-serif;
+  font-size: 18px;
 }
 
 .deadline-days .inner {
-  width: 100px;
+  width: 150px;
   position: relative;
   top: 0;
   left: 0;
@@ -939,7 +945,7 @@ html *::after {
   background: #000;
 }
 .mask-white {
-  right: 0;
+  left: 0;
 }
 
 /* Flames */
@@ -1181,6 +1187,7 @@ footer {
 }
 
 .footer-content {
+  display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
@@ -1233,7 +1240,7 @@ footer {
 
 .footer-bottom {
   background: #000;
-  width: 100vw;
+  width: 100%;
   padding: 20px 0;
   text-align: center;
 }
